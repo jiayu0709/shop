@@ -444,6 +444,26 @@
     link: "https://maps.app.goo.gl/2x9Yx4wYi9aSkfCW9?g_st=com.google.maps.preview.copyg_st=com.google.maps.preview.copyg_st=com.google.maps.preview.copy",
     shoplink: "https://www.instagram.com/yachin__balle"
 },
+{
+    name: "龍乒乓球館",
+    image: "",
+    address: "高雄市左營區自由四路488號2樓",
+    phone: "0973057125",
+    lineId: "",
+    offer: "依店家提供該年度優惠為主",
+    link: "https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E4%B9%92%E4%B9%93%E7%90%83%E9%A4%A8%20%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E8%87%AA%E7%94%B1%E5%9B%9B%E8%B7%AF488%E8%99%9F2%E6%A8%93",
+    shoplink: "https://client.beautinq.com/shop/ab32f53e-d521-4d55-81b6-6f61b9b342ff/appointment/services"
+},
+{
+    name: "深緣及水",
+    image: "",
+    address: "臺南市安平區湖內一街33號",
+    phone: "0910377082",
+    lineId: "",
+    offer: "依店家提供該年度優惠為主",
+    link: "https://www.google.com/maps/search/?api=1&query=%E6%B7%B1%E7%B7%A3%E5%8F%8A%E6%B0%B4%20%E8%87%BA%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E6%B9%96%E5%85%A7%E4%B8%80%E8%A1%9733%E8%99%9F",
+    shoplink: "https://www.butterflylove.com.tw/"
+},
     ];
 
     const list = document.getElementById("partner-list");
@@ -451,7 +471,7 @@
       const card = document.createElement("div");
       card.className = "card";
       card.innerHTML = `
-        <img src="${partner.image}" alt="${partner.name}" />
+        ${partner.image ? `<img src="${partner.image}" alt="${partner.name}" />` : ``}
         <div class="card-inner">
           <a class="info-button" href="${partner.shoplink}" target="_blank">
             <span>商家資訊</span>
